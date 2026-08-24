@@ -431,6 +431,18 @@ namespace AssignmentOOP01
 
             #endregion
 
+            #region Part01
+
+            #region Q1 OOP05
+
+            // a) When one object variable is assigned to another, both variables refer to the same object
+            // b) no , assigning one object to another does not create a new object. It copies the reference
+            // c) Copying an object creates a separate object, while copying a reference makes two variables refer to the same object 
+
+            #endregion 
+
+            #endregion
+
         }
     }
 }
