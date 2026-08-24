@@ -439,7 +439,17 @@ namespace AssignmentOOP01
             // b) no , assigning one object to another does not create a new object. It copies the reference
             // c) Copying an object creates a separate object, while copying a reference makes two variables refer to the same object 
 
-            #endregion 
+            #endregion
+
+            #region Q2 OOP05
+
+            // a) A Shallow Copy creates a new object but copies the references of reference-type members (Nested Object)
+            // b) A Deep Copy creates a new object and independent copies of its reference-type members
+            // c) In a Shallow Copy, reference-type members refer to the same objects as the original
+            // d) In a Deep Copy, reference-type members refer to separate objects
+            // e) Deep Copy is safer when we need to modify the copied object without affecting the original object
+
+            #endregion
 
             #endregion
 
