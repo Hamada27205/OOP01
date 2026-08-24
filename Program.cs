@@ -461,6 +461,15 @@ namespace AssignmentOOP01
 
             #endregion
 
+            #region Q4 OOP05
+
+            // a) An Extension Method allows us to add new functionality to an existing type without modifying its original class
+            // b) The this keyword must be used in the first parameter
+            // c) An Extension Method must be declared inside a static class
+            // d) No, an Extension Method cannot access private members of the class it extends
+
+            #endregion
+
             #endregion
 
         }
