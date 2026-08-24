@@ -451,6 +451,16 @@ namespace AssignmentOOP01
 
             #endregion
 
+            #region Q3 OOP05
+
+            // a) A static field belongs to the class and is shared by all objects, while an instance field belongs to each object separately
+            // b) A static method belongs to the class. It cannot directly access instance members
+            // c) A static constructor initializes static members and is executed only once before the class is first used
+            // d) A static class contains only static members. You cannot create an object from a static class
+
+
+            #endregion
+
             #endregion
 
         }
