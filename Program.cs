@@ -470,6 +470,15 @@ namespace AssignmentOOP01
 
             #endregion
 
+            #region Q5 OOP05
+
+            // a) A Partial Class allows one class to be divided into multiple files
+            // b) Developers split a class into multiple files to organize the code and make it easier to maintain
+            // c) A Partial Method is a method that can be declared in one part of a partial class and implemented in another part
+            // d) If a partial method has no implementation, it is removed by the compiler
+
+            #endregion
+
             #endregion
 
         }
