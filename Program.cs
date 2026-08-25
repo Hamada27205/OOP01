@@ -59,327 +59,555 @@ namespace AssignmentOOP01
             #region Q3
 
 
-            //Driver driver = new Driver(2, "Ahmed Ali", "01030320746");
+            //            Driver driver = new Driver(2, "Ahmed Ali", "01030320746");
 
-            //DeliveryCenter center = new DeliveryCenter();
-            //string centerName;
+            //            DeliveryCenter center = new DeliveryCenter();
+            //            string centerName;
 
-            //do
-            //{
-            //    Console.Write("Enter Center Name: ");
-            //    centerName = Console.ReadLine();
+            //            do
+            //            {
+            //                Console.Write("Enter Center Name: ");
+            //                centerName = Console.ReadLine();
 
-            //    if (string.IsNullOrWhiteSpace(centerName))
-            //    {
-            //        Console.WriteLine("Center Name cannot be empty. Please enter it again.");
-            //    }
+            //                if (string.IsNullOrWhiteSpace(centerName))
+            //                {
+            //                    Console.WriteLine("Center Name cannot be empty. Please enter it again.");
+            //                }
 
-            //} while (string.IsNullOrWhiteSpace(centerName));
-            //center.CenterName = centerName;
+            //            } while (string.IsNullOrWhiteSpace(centerName));
+            //            center.CenterName = centerName;
 
-            //center.Driver = driver;
+            //            center.Driver = driver;
 
-            //Console.WriteLine($"Driver ID: {center.Driver.DriverId}");
-            //Console.WriteLine($"Driver Name: {center.Driver.FullName}");
-            //Console.WriteLine($"Driver Phone: {center.Driver.PhoneNumber}");
+            //            Console.WriteLine($"Driver ID: {center.Driver.DriverId}");
+            //            Console.WriteLine($"Driver Name: {center.Driver.FullName}");
+            //            Console.WriteLine($"Driver Phone: {center.Driver.PhoneNumber}");
 
-            //Console.WriteLine("---------------------");
+            //            Console.WriteLine("---------------------");
 
-            //Console.WriteLine("\nEnter Standard Shipment Data");
+            //            Console.WriteLine("\nEnter Standard Shipment Data");
 
-            //Console.Write("TrackingCode: ");
-            //string standardCode = Console.ReadLine();
+            //            Console.Write("TrackingCode: ");
+            //            string standardCode = Console.ReadLine();
 
-            //Console.Write("Description: ");
-            //string standardDesc = Console.ReadLine();
+            //            Console.Write("Description: ");
+            //            string standardDesc = Console.ReadLine();
 
-            //Console.Write("Weight: ");
-            //decimal standardWeight = decimal.Parse(Console.ReadLine());
+            //            Console.Write("Weight: ");
+            //            decimal standardWeight = decimal.Parse(Console.ReadLine());
 
-            //Console.Write("DeliveryFee: ");
-            //decimal standardFee = decimal.Parse(Console.ReadLine());
+            //            Console.Write("DeliveryFee: ");
+            //            decimal standardFee = decimal.Parse(Console.ReadLine());
 
-            //Console.Write("City: ");
-            //string standardCity = Console.ReadLine();
+            //            Console.Write("City: ");
+            //            string standardCity = Console.ReadLine();
 
-            //Console.Write("Street: ");
-            //string standardStreet = Console.ReadLine();
+            //            Console.Write("Street: ");
+            //            string standardStreet = Console.ReadLine();
 
-            //Console.Write("Building Number: ");
-            //int standardBuilding = int.Parse(Console.ReadLine());
+            //            Console.Write("Building Number: ");
+            //            int standardBuilding = int.Parse(Console.ReadLine());
 
-            //DeliveryAddress standardAddress =
-            //    new DeliveryAddress(standardCity, standardStreet, standardBuilding);
+            //            DeliveryAddress standardAddress =
+            //                new DeliveryAddress(standardCity, standardStreet, standardBuilding);
 
-            //StandardShipment standardShipment =
-            //    new StandardShipment(
-            //        standardCode,
-            //        standardDesc,
-            //        standardWeight,
-            //        standardFee,
-            //        standardAddress);
+            //            StandardShipment standardShipment =
+            //                new StandardShipment(
+            //                    standardCode,
+            //                    standardDesc,
+            //                    standardWeight,
+            //                    standardFee,
+            //                    standardAddress);
 
-            //Console.WriteLine("---------------------");
+            //            Console.WriteLine("---------------------");
 
-            //Console.WriteLine("Enter Express Shipment Data");
+            //            Console.WriteLine("Enter Express Shipment Data");
 
-            //Console.Write("TrackingCode: ");
-            //string expressCode = Console.ReadLine();
+            //            Console.Write("TrackingCode: ");
+            //            string expressCode = Console.ReadLine();
 
-            //Console.Write("Description: ");
-            //string expressDesc = Console.ReadLine();
+            //            Console.Write("Description: ");
+            //            string expressDesc = Console.ReadLine();
 
-            //Console.Write("Weight: ");
-            //decimal expressWeight = decimal.Parse(Console.ReadLine());
+            //            Console.Write("Weight: ");
+            //            decimal expressWeight = decimal.Parse(Console.ReadLine());
 
-            //Console.Write("DeliveryFee: ");
-            //decimal expressFee = decimal.Parse(Console.ReadLine());
+            //            Console.Write("DeliveryFee: ");
+            //            decimal expressFee = decimal.Parse(Console.ReadLine());
 
-            //Console.Write("City: ");
-            //string expressCity = Console.ReadLine();
+            //            Console.Write("City: ");
+            //            string expressCity = Console.ReadLine();
 
-            //Console.Write("Street: ");
-            //string expressStreet = Console.ReadLine();
+            //            Console.Write("Street: ");
+            //            string expressStreet = Console.ReadLine();
 
-            //Console.Write("Building Number: ");
-            //int expressBuilding = int.Parse(Console.ReadLine());
+            //            Console.Write("Building Number: ");
+            //            int expressBuilding = int.Parse(Console.ReadLine());
 
-            //DeliveryAddress expressAddress =
-            //    new DeliveryAddress(expressCity, expressStreet, expressBuilding);
+            //            DeliveryAddress expressAddress =
+            //                new DeliveryAddress(expressCity, expressStreet, expressBuilding);
 
-            //Console.Write("Extra Fee: ");
-            //decimal extraFee = decimal.Parse(Console.ReadLine());
+            //            Console.Write("Extra Fee: ");
+            //            decimal extraFee = decimal.Parse(Console.ReadLine());
 
-            //ExpressShipment expressShipment =
-            //    new ExpressShipment(
-            //        expressCode,
-            //        expressDesc,
-            //        expressWeight,
-            //        expressFee,
-            //        expressAddress,
-            //        extraFee);
+            //            ExpressShipment expressShipment =
+            //                new ExpressShipment(
+            //                    expressCode,
+            //                    expressDesc,
+            //                    expressWeight,
+            //                    expressFee,
+            //                    expressAddress,
+            //                    extraFee);
 
-            //Console.WriteLine("---------------------");
+            //            Console.WriteLine("---------------------");
 
-            //Console.WriteLine("Enter International Shipment Data");
+            //            Console.WriteLine("Enter International Shipment Data");
 
-            //Console.Write("TrackingCode: ");
-            //string internationalCode = Console.ReadLine();
+            //            Console.Write("TrackingCode: ");
+            //            string internationalCode = Console.ReadLine();
 
-            //Console.Write("Description: ");
-            //string internationalDesc = Console.ReadLine();
+            //            Console.Write("Description: ");
+            //            string internationalDesc = Console.ReadLine();
 
-            //Console.Write("Weight: ");
-            //decimal internationalWeight = decimal.Parse(Console.ReadLine());
+            //            Console.Write("Weight: ");
+            //            decimal internationalWeight = decimal.Parse(Console.ReadLine());
 
-            //Console.Write("DeliveryFee: ");
-            //decimal internationalFee = decimal.Parse(Console.ReadLine());
+            //            Console.Write("DeliveryFee: ");
+            //            decimal internationalFee = decimal.Parse(Console.ReadLine());
 
-            //Console.Write("City: ");
-            //string internationalCity = Console.ReadLine();
+            //            Console.Write("City: ");
+            //            string internationalCity = Console.ReadLine();
 
-            //Console.Write("Street: ");
-            //string internationalStreet = Console.ReadLine();
+            //            Console.Write("Street: ");
+            //            string internationalStreet = Console.ReadLine();
 
-            //Console.Write("Building Number: ");
-            //int internationalBuilding = int.Parse(Console.ReadLine());
+            //            Console.Write("Building Number: ");
+            //            int internationalBuilding = int.Parse(Console.ReadLine());
 
-            //DeliveryAddress internationalAddress =
-            //    new DeliveryAddress(
-            //        internationalCity,
-            //        internationalStreet,
-            //        internationalBuilding);
+            //            DeliveryAddress internationalAddress =
+            //                new DeliveryAddress(
+            //                    internationalCity,
+            //                    internationalStreet,
+            //                    internationalBuilding);
 
-            //Console.Write("Destination Country: ");
-            //string destinationCountry = Console.ReadLine();
+            //            Console.Write("Destination Country: ");
+            //            string destinationCountry = Console.ReadLine();
 
-            //Console.Write("Customs Fee: ");
-            //decimal customsFee = decimal.Parse(Console.ReadLine());
+            //            Console.Write("Customs Fee: ");
+            //            decimal customsFee = decimal.Parse(Console.ReadLine());
 
-            //InternationalShipment internationalShipment =
-            //    new InternationalShipment(
-            //        internationalCode,
-            //        internationalDesc,
-            //        internationalWeight,
-            //        internationalFee,
-            //        internationalAddress,
-            //        destinationCountry,
-            //        customsFee);
+            //            InternationalShipment internationalShipment =
+            //                new InternationalShipment(
+            //                    internationalCode,
+            //                    internationalDesc,
+            //                    internationalWeight,
+            //                    internationalFee,
+            //                    internationalAddress,
+            //                    destinationCountry,
+            //                    customsFee);
 
-            //Console.WriteLine("---------------------");
+            //            Console.WriteLine("---------------------");
 
 
-
-            //center.PrintAllShipments();
-
-            //DeliveryHelper.PrintShipmentDetails(standardShipment);
-            //DeliveryHelper.PrintShipmentDetails(expressShipment);
-            //DeliveryHelper.PrintShipmentDetails(internationalShipment);
-
-            //Console.WriteLine("Updating Weight...");
-
-            //Console.WriteLine($"Original Weight : {standardShipment.Weight} KG");
-
-            //standardShipment.UpdateWeight(5);
-
-            //Console.WriteLine($"Updated Weight : {standardShipment.Weight} KG");
-
-            //standardShipment.UpdateWeight(5, 0.5m);
-
-            //Console.WriteLine($"Updated Weight After Packing : {standardShipment.Weight} KG");
-
-            //Console.WriteLine("---------------------");
-
-            //Shipment[] mixedShipments =
-            //{
-            //    standardShipment,
-            //    expressShipment,
-            //    internationalShipment
-            // };
-
-            //foreach (Shipment s in mixedShipments)
-            //{
-            //    s.PrintShipment();
-            //}
-
-            //// Search
-            //Console.Write("Enter Tracking Code to Search: ");
-            //string searchCode = Console.ReadLine();
-
-            //Shipment foundShipment = center[searchCode];
-
-            //if (foundShipment != null)
-            //    foundShipment.PrintShipment();
-            //else
-            //    Console.WriteLine("Shipment not found.");
-
-
-
-            //Console.Write("Enter Tracking Code to Remove: ");
-            //string removeCode = Console.ReadLine();
-
-            //if (center.RemoveShipment(removeCode))
-            //    Console.WriteLine("Shipment removed successfully.");
-            //else
-            //    Console.WriteLine("Shipment not found.");
-
-
-            //center.PrintAllShipments();
-            //Console.WriteLine("---------------------");
-
-            //Console.WriteLine($"Enter Shipment {1} Data");
-
-            //Console.Write("TrackingCode: ");
-            //string code = Console.ReadLine();
-
-            //Console.Write("Description: ");
-            //string desc = Console.ReadLine();
-
-            //Console.Write("Weight: ");
-            //decimal weight = decimal.Parse(Console.ReadLine());
-
-            //Console.Write("DeliveryFee: ");
-            //decimal fee = decimal.Parse(Console.ReadLine());
-
-
-            //Console.Write("City: ");
-            //string city = Console.ReadLine();
-
-            //Console.Write("Street: ");
-            //string street = Console.ReadLine();
-
-            //Console.Write("Building Number: ");
-            //int building = int.Parse(Console.ReadLine());
-
-
-            //DeliveryAddress address =
-            //    new DeliveryAddress(city, street, building);
-
-
-            //Shipment newshipment =
-            //    new StandardShipment(code, desc, weight, fee, address);
-
-
-            //bool added = center.AddShipment(newshipment);
-
-
-            //if (added)
-            //    Console.WriteLine("Shipment added successfully.");
-
-
-            //DeliveryAddress address1 = new DeliveryAddress("cairo", "Tahrir Street", 15);
-            //DeliveryAddress address2 = address1;
-            //address2.City = "Giza";
-            //address2.Street = "Faisal";
-            //address2.BuildingNumber = 20;
-            //Console.WriteLine(address1.GetFullAddress());
-            //Console.WriteLine(address2.GetFullAddress());
-
-
-            //Shipment shipment = new Shipment(
-            //    "SH-101",
-            //    "Laptop",
-            //    3,
-            //    100,
-            //    address1
-            //);
-
-            //shipment.PrintShipment// CompletedShipment is a sealed class,
-            // so no class can inherit from it.
-
-            // GenerateCustomsReport() is a sealed override in PriorityInternationalShipment,
-            // so derived classes cannot override it again.
-
-
-
-            //            center.AddShipment(standardShipment);
-            //            center.AddShipment(expressShipment);
-            //            center.AddShipment(internationalShipment);
 
             //            center.PrintAllShipments();
 
-            //            Console.WriteLine("==========================================");
-            //            Console.WriteLine("Tracking Status");
-            //            Console.WriteLine("==========================================");
+            //            DeliveryHelper.PrintShipmentDetails(standardShipment);
+            //            DeliveryHelper.PrintShipmentDetails(expressShipment);
+            //            DeliveryHelper.PrintShipmentDetails(internationalShipment);
 
-            //            center.PrintTrackingStatuses();
+            //            Console.WriteLine("Updating Weight...");
 
-            //            Console.WriteLine("==========================================");
-            //            Console.WriteLine("Insurance");
-            //            Console.WriteLine("==========================================");
+            //            Console.WriteLine($"Original Weight : {standardShipment.Weight} KG");
 
-            //            center.CalculateInsurance();
+            //            standardShipment.UpdateWeight(5);
 
-            //            Console.WriteLine("==========================================");
+            //            Console.WriteLine($"Updated Weight : {standardShipment.Weight} KG");
 
-            //            ITrackable[] trackableShipments =
+            //            standardShipment.UpdateWeight(5, 0.5m);
+
+            //            Console.WriteLine($"Updated Weight After Packing : {standardShipment.Weight} KG");
+
+            //            Console.WriteLine("---------------------");
+
+            //            Shipment[] mixedShipments =
             //            {
-            //    standardShipment,
-            //    expressShipment,
-            //    internationalShipment
-            //};
+            //                standardShipment,
+            //                expressShipment,
+            //                internationalShipment
+            //             };
 
-            //            foreach (ITrackable item in trackableShipments)
+            //            foreach (Shipment s in mixedShipments)
             //            {
-            //                Console.WriteLine(item.GetTrackingStatus());
+            //                s.PrintShipment();
             //            }
 
-            //            IInsurable[] insurableShipments =
-            //            {
-            //    standardShipment,
-            //    expressShipment,
-            //    internationalShipment
-            //};
+            //            // Search
+            //            Console.Write("Enter Tracking Code to Search: ");
+            //            string searchCode = Console.ReadLine();
 
-            //            foreach (IInsurable item in insurableShipments)
-            //            {
-            //                Console.WriteLine(item.CalculateInsurance());
-            //            }
+            //            Shipment foundShipment = center[searchCode];
 
-            //            Console.WriteLine("==========================================");
-            //            Console.WriteLine("Interface Polymorphism Demonstrated Successfully.");
+            //            if (foundShipment != null)
+            //                foundShipment.PrintShipment();
+            //            else
+            //                Console.WriteLine("Shipment not found.");
 
 
+
+            //            Console.Write("Enter Tracking Code to Remove: ");
+            //            string removeCode = Console.ReadLine();
+
+            //            if (center.RemoveShipment(removeCode))
+            //                Console.WriteLine("Shipment removed successfully.");
+            //            else
+            //                Console.WriteLine("Shipment not found.");
+
+
+            //            center.PrintAllShipments();
+            //            Console.WriteLine("---------------------");
+
+            //            Console.WriteLine($"Enter Shipment {1} Data");
+
+            //            Console.Write("TrackingCode: ");
+            //            string code = Console.ReadLine();
+
+            //            Console.Write("Description: ");
+            //            string desc = Console.ReadLine();
+
+            //            Console.Write("Weight: ");
+            //            decimal weight = decimal.Parse(Console.ReadLine());
+
+            //            Console.Write("DeliveryFee: ");
+            //            decimal fee = decimal.Parse(Console.ReadLine());
+
+
+            //            Console.Write("City: ");
+            //            string city = Console.ReadLine();
+
+            //            Console.Write("Street: ");
+            //            string street = Console.ReadLine();
+
+            //            Console.Write("Building Number: ");
+            //            int building = int.Parse(Console.ReadLine());
+
+
+            //            DeliveryAddress address =
+            //                new DeliveryAddress(city, street, building);
+
+
+            //            Shipment newshipment =
+            //                new StandardShipment(code, desc, weight, fee, address);
+
+
+            //            bool added = center.AddShipment(newshipment);
+
+
+            //            if (added)
+            //                Console.WriteLine("Shipment added successfully.");
+
+
+            //            DeliveryAddress address1 = new DeliveryAddress("cairo", "Tahrir Street", 15);
+            //            DeliveryAddress address2 = address1;
+            //            address2.City = "Giza";
+            //            address2.Street = "Faisal";
+            //            address2.BuildingNumber = 20;
+            //            Console.WriteLine(address1.GetFullAddress());
+            //            Console.WriteLine(address2.GetFullAddress());
+
+
+            //            Shipment shipment = new Shipment(
+            //                "SH-101",
+            //                "Laptop",
+            //                3,
+            //                100,
+            //                address1
+            //            );
+
+            //            shipment.PrintShipment();// CompletedShipment is a sealed class,
+            //             so no class can inherit from it.
+
+            //             GenerateCustomsReport() is a sealed override in PriorityInternationalShipment,
+            //             so derived classes cannot override it again.
+
+
+
+            //                        center.AddShipment(standardShipment);
+            //        center.AddShipment(expressShipment);
+            //                        center.AddShipment(internationalShipment);
+
+            //                        center.PrintAllShipments();
+
+            //                        Console.WriteLine("==========================================");
+            //                        Console.WriteLine("Tracking Status");
+            //                        Console.WriteLine("==========================================");
+
+            //                        center.PrintTrackingStatuses();
+
+            //                        Console.WriteLine("==========================================");
+            //                        Console.WriteLine("Insurance");
+            //                        Console.WriteLine("==========================================");
+
+            //                        center.CalculateInsurance();
+
+            //                        Console.WriteLine("==========================================");
+
+            //                        ITrackable[] trackableShipments =
+            //                        {
+            //                standardShipment,
+            //                expressShipment,
+            //                internationalShipment
+            //            };
+
+            //                        foreach (ITrackable item in trackableShipments)
+            //                        {
+            //                            Console.WriteLine(item.GetTrackingStatus());
+            //                        }
+
+            //                        IInsurable[] insurableShipments =
+            //                        {
+            //                standardShipment,
+            //                expressShipment,
+            //                internationalShipment
+            //            };
+
+            //                        foreach (IInsurable item in insurableShipments)
+            //                        {
+            //                            Console.WriteLine(item.CalculateInsurance());
+            //                        }
+
+            //Console.WriteLine("==========================================");
+            //Console.WriteLine("Interface Polymorphism Demonstrated Successfully.");
+
+            // OOP05
+
+            //Console.WriteLine("==========================================");
+            //Console.WriteLine("Smart Delivery Management System");
+            //Console.WriteLine("==========================================");
+            //Console.WriteLine();
+
+            //// Static Constructor
+            //// Runs automatically when Shipment is used for the first time.
+
+            //// Creating Shipments
+            //Console.WriteLine("==========================================");
+            //Console.WriteLine("Creating Shipments...");
+            //Console.WriteLine("==========================================");
+            //Console.WriteLine();
+
+            //DeliveryAddress address1 = new DeliveryAddress("Cairo", "Main Street", 10);
+            //DeliveryAddress address2 = new DeliveryAddress("Cairo", "Second Street", 20);
+            //DeliveryAddress address3 = new DeliveryAddress("Cairo", "Third Street", 30);
+
+            //Shipment shipment1 = new StandardShipment(
+            //    "SH001",
+            //    "Standard Shipment",
+            //    3,
+            //    50,
+            //    address1
+            //);
+
+            //Shipment shipment2 = new ExpressShipment(
+            //    "SH002",
+            //    "Express Shipment",
+            //    2,
+            //    50,
+            //    address2,
+            //    20
+            //);
+
+            //Shipment shipment3 = new InternationalShipment(
+            //    "SH003",
+            //    "International Shipment",
+            //    8,
+            //    50,
+            //    address3,
+            //    "USA",
+            //    100
+            //);
+
+            //Console.WriteLine("Standard Shipment Created");
+            //Console.WriteLine("Express Shipment Created");
+            //Console.WriteLine("International Shipment Created");
+            //Console.WriteLine();
+
+            //Console.WriteLine($"Total Shipments Created : {Shipment.GetTotalShipmentsCreated()}");
+            //Console.WriteLine();
+
+
+            
+            //// Object Copying
+            
+
+            //Console.WriteLine("==========================================");
+            //Console.WriteLine("Object Copying");
+            //Console.WriteLine("==========================================");
+            //Console.WriteLine();
+
+            //Shipment assignedShipment = shipment1;
+
+            //Console.WriteLine($"Original Shipment  : {shipment1.TrackingCode}");
+            //Console.WriteLine($"Assigned Shipment  : {assignedShipment.TrackingCode}");
+            //Console.WriteLine();
+
+            //Console.WriteLine($"Same Object : {ReferenceEquals(shipment1, assignedShipment)}");
+            //Console.WriteLine();
+
+            //// Actual Copy
+            //Shipment copiedShipment = shipment1.CopyShipment();
+
+            //Console.WriteLine($"Copied Shipment    : {copiedShipment.TrackingCode}");
+            //Console.WriteLine($"Same Object : {ReferenceEquals(shipment1, copiedShipment)}");
+            //Console.WriteLine();
+
+
+            //// Shallow Copy
+
+
+            //Console.WriteLine("------------------------------------------");
+            //Console.WriteLine("Shallow Copy");
+            //Console.WriteLine("------------------------------------------");
+            //Console.WriteLine();
+
+            //Shipment shallowCopy = shipment1.ShallowCopy();
+
+            //Console.WriteLine($"Original Shipment Address : {shipment1.Destination.City}");
+            //Console.WriteLine($"Copied Shipment Address   : {shallowCopy.Destination.City}");
+            //Console.WriteLine();
+
+            //Console.WriteLine("Changing copied shipment address...");
+            //Console.WriteLine();
+
+            //DeliveryAddress shallowAddress = shallowCopy.Destination;
+            //shallowAddress.City = "Giza";
+            //shallowCopy.Destination = shallowAddress;
+
+            //Console.WriteLine($"Original Shipment Address : {shipment1.Destination.City}");
+            //Console.WriteLine($"Copied Shipment Address   : {shallowCopy.Destination.City}");
+            //Console.WriteLine();
+
+            //Console.WriteLine(
+            //    $"Same DeliveryAddress Object : {ReferenceEquals(shipment1.Destination, shallowCopy.Destination)}"
+            //);
+
+            //Console.WriteLine();
+
+
+           
+            //// Deep Copy
+            
+
+            //Console.WriteLine("------------------------------------------");
+            //Console.WriteLine("Deep Copy");
+            //Console.WriteLine("------------------------------------------");
+            //Console.WriteLine();
+
+            
+            //DeliveryAddress originalAddress = shipment1.Destination;
+            //originalAddress.City = "Cairo";
+            //shipment1.Destination = originalAddress;
+
+            //Shipment deepCopy = shipment1.DeepCopy();
+
+            //Console.WriteLine($"Original Shipment Address : {shipment1.Destination.City}");
+            //Console.WriteLine($"Copied Shipment Address   : {deepCopy.Destination.City}");
+            //Console.WriteLine();
+
+            //Console.WriteLine("Changing copied shipment address...");
+            //Console.WriteLine();
+
+            //DeliveryAddress deepAddress = deepCopy.Destination;
+            //deepAddress.City = "Giza";
+            //deepCopy.Destination = deepAddress;
+
+            //Console.WriteLine($"Original Shipment Address : {shipment1.Destination.City}");
+            //Console.WriteLine($"Copied Shipment Address   : {deepCopy.Destination.City}");
+            //Console.WriteLine();
+
+            //Console.WriteLine(
+            //    $"Same DeliveryAddress Object : {ReferenceEquals(shipment1.Destination, deepCopy.Destination)}"
+            //);
+
+            //Console.WriteLine();
+
+
+            
+            //// Extension Methods
+            
+
+            //Console.WriteLine("==========================================");
+            //Console.WriteLine("Extension Methods");
+            //Console.WriteLine("==========================================");
+            //Console.WriteLine();
+
+            //Console.WriteLine(shipment1.GetSummary());
+            //Console.WriteLine(shipment2.GetSummary());
+            //Console.WriteLine(shipment3.GetSummary());
+
+            //Console.WriteLine();
+
+            //Console.WriteLine($"SH001 Is Delivered : {shipment1.IsDelivered()}");
+            //Console.WriteLine($"SH003 Is Delivered : {shipment3.IsDelivered()}");
+
+            //Console.WriteLine();
+
+
+
+            //// Tracking Status
+            
+            //Console.WriteLine("==========================================");
+            //Console.WriteLine("Tracking Status");
+            //Console.WriteLine("==========================================");
+            //Console.WriteLine();
+
+            //shipment2.UpdateTrackingStatus("Out For Delivery");
+
+            //Console.WriteLine();
+
+
+            
+            //// Static Utilities
+            
+
+            //Console.WriteLine("==========================================");
+            //Console.WriteLine("Static Utilities");
+            //Console.WriteLine("==========================================");
+            //Console.WriteLine();
+
+            //DeliveryUtilities.PrintSystemTitle();
+
+            //Console.WriteLine();
+
+            //Console.WriteLine(
+            //    $"Total Shipments Created : {Shipment.GetTotalShipmentsCreated()}"
+            //);
+
+            //Console.WriteLine();
+
+
+           
+            //// Partial Method
+            
+
+            //Console.WriteLine("==========================================");
+            //Console.WriteLine("Partial Method");
+            //Console.WriteLine("==========================================");
+            //Console.WriteLine();
+
+            //shipment3.UpdateTrackingStatus("Delivered");
+
+            //Console.WriteLine();
+
+
+            
+            //// Completed
+            
+
+            //Console.WriteLine("==========================================");
+            //Console.WriteLine("Assignment Completed");
+            //Console.WriteLine("==========================================");
+
+            // Help with AI and search علشان انا دخلت كام حاجه في بعضها
 
             #endregion
 
@@ -480,6 +708,8 @@ namespace AssignmentOOP01
             #endregion
 
             #endregion
+
+
 
         }
     }
